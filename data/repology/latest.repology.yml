@@ -111,6 +111,18 @@
     - tgagnaux@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: colima
+  visiblename: colima
+  version: 0.10.3
+  origversion: null
+  status: newest
+  summary: Container runtimes with minimal setup
+  maintainers:
+    - service@aaschmid.de
+    - tgagnaux@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: colima
   visiblename: colima
