@@ -24,6 +24,16 @@ Total: **11,904** lines of code across **128** files in the top 5 languages.
 | Nix | 68 | 3 | 11 | 4 |
 | Makefile | 64 | 0 | 18 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.2 / 10**
+
+Lowest-scoring checks:
+
+- **Security-Policy** (4/10) — security policy file detected
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/abiosoft/colima>
@@ -38,7 +48,7 @@ Total: **11,904** lines of code across **128** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 31,946 · **Forks**: 648 · **Open issues**: 919 · **Contributors**: 112
+- **Stars**: 31,952 · **Forks**: 649 · **Open issues**: 919 · **Contributors**: 112
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **11,904** lines of code across **128** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 13 | 0 | 5 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 22 | 0 | 14 | 0 |
-| 90d | 2026-09-06 | 0 | 5 | 28 | 0 | 17 | 6 |
-| last180d | 2026-06-08 | 0 | 21 | 40 | 2 | 26 | 23 |
-| 360d | 2025-12-10 | 4 | 82 | 42 | 25 | 46 | 99 |
-| last720d | 2024-12-15 | 10 | 167 | 44 | 81 | 104 | 208 |
+| 30d | 2026-11-06 | 0 | 0 | 13 | 0 | 5 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 22 | 0 | 13 | 0 |
+| 90d | 2026-09-07 | 0 | 5 | 27 | 0 | 17 | 6 |
+| last180d | 2026-06-09 | 0 | 20 | 40 | 2 | 26 | 23 |
+| 360d | 2025-12-11 | 4 | 82 | 42 | 25 | 46 | 99 |
+| last720d | 2024-12-16 | 10 | 165 | 44 | 80 | 103 | 206 |
 
 ## Release assets
 
@@ -68,15 +78,6 @@ Total: **11,904** lines of code across **128** files in the top 5 languages.
 | [colima-Linux-x86_64](https://github.com/abiosoft/colima/releases/download/v0.10.3/colima-Linux-x86_64) | 15.4 MiB | `native/linux/x64` |
 | [colima-Linux-x86_64.sha256sum](https://github.com/abiosoft/colima/releases/download/v0.10.3/colima-Linux-x86_64.sha256sum) | 86 B | `native/linux/x64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/colima). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.10.3` | ✅ latest |
-| Nix unstable | `0.10.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for colima lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `colima` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +87,4 @@ Install metadata for colima lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:59:04Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:47:56Z._
