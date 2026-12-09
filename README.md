@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,978 · **Forks**: 652 · **Open issues**: 919 · **Contributors**: 112
+- **Stars**: 31,989 · **Forks**: 653 · **Open issues**: 919 · **Contributors**: 112
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 13 | 0 | 5 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 19 | 0 | 12 | 0 |
-| 90d | 2026-09-09 | 0 | 5 | 26 | 0 | 15 | 6 |
-| last180d | 2026-06-11 | 0 | 20 | 40 | 2 | 26 | 21 |
-| 360d | 2025-12-13 | 4 | 82 | 42 | 25 | 46 | 99 |
-| last720d | 2024-12-18 | 9 | 164 | 44 | 79 | 101 | 202 |
+| 30d | 2026-11-09 | 0 | 0 | 10 | 0 | 4 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 19 | 0 | 12 | 0 |
+| 90d | 2026-09-10 | 0 | 5 | 26 | 0 | 15 | 6 |
+| last180d | 2026-06-12 | 0 | 20 | 40 | 2 | 26 | 21 |
+| 360d | 2025-12-14 | 4 | 82 | 42 | 25 | 46 | 99 |
+| last720d | 2024-12-19 | 9 | 164 | 44 | 79 | 101 | 202 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for colima lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:22:17Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:41:15Z._
