@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 32,072 · **Forks**: 663 · **Open issues**: 920 · **Contributors**: 112
+- **Stars**: 32,092 · **Forks**: 662 · **Open issues**: 920 · **Contributors**: 112
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 3 | 0 | 4 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 6 | 0 | 12 | 0 |
-| 90d | 2026-09-17 | 0 | 2 | 15 | 0 | 15 | 2 |
-| last180d | 2026-06-19 | 0 | 16 | 30 | 2 | 26 | 18 |
-| 360d | 2025-12-21 | 4 | 80 | 33 | 25 | 46 | 99 |
-| last720d | 2024-12-26 | 9 | 164 | 35 | 79 | 101 | 202 |
+| 30d | 2026-11-18 | 0 | 0 | 2 | 0 | 3 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 6 | 0 | 12 | 0 |
+| 90d | 2026-09-19 | 0 | 2 | 15 | 0 | 15 | 2 |
+| last180d | 2026-06-21 | 0 | 16 | 30 | 2 | 26 | 18 |
+| 360d | 2025-12-23 | 4 | 80 | 33 | 25 | 46 | 99 |
+| last720d | 2024-12-28 | 9 | 162 | 35 | 78 | 101 | 202 |
 
 ## Release assets
 
@@ -78,6 +78,15 @@ Lowest-scoring checks:
 | [colima-Linux-x86_64](https://github.com/abiosoft/colima/releases/download/v0.10.3/colima-Linux-x86_64) | 15.4 MiB | `native/linux/x64` |
 | [colima-Linux-x86_64.sha256sum](https://github.com/abiosoft/colima/releases/download/v0.10.3/colima-Linux-x86_64.sha256sum) | 86 B | `native/linux/x64` |
 
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/colima). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.10.3` | ✅ latest |
+| Nix unstable | `0.10.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for colima lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `colima` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +96,4 @@ Install metadata for colima lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:17:08Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:28:50Z._
