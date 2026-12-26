@@ -135,3 +135,27 @@
     - tgagnaux@gmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: colima
+  binname: colima
+  visiblename: colima
+  version: 0.10.3
+  origversion: 0.10.3-1
+  status: newest
+  summary: Container runtimes on macOS (and Linux) with minimal setup.
+  maintainers:
+    - seniordevops@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: colima-bin
+  binname: colima-bin
+  visiblename: colima-bin
+  version: 0.10.3
+  origversion: 0.10.3-1
+  status: newest
+  summary: Container runtimes on macOS (and Linux) with minimal setup.
+  maintainers:
+    - seniordevops@aur
+  licenses:
+    - MIT
